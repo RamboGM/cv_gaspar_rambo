@@ -1,14 +1,16 @@
 export type BudgetSummary = {
   projectType: string;
-  totalValue: string;
+  totalValue?: string;
   estimatedTimeline: string;
-  paymentSchedule: string;
+  paymentSchedule?: string;
 };
 
 export type BudgetSection = {
   title: string;
   description?: string;
   items?: string[];
+  /** Subgrupos con título propio, para desgloses largos. */
+  groups?: { title: string; items: string[] }[];
   /** "note" resalta el bloque con el acento; "warn" lo marca como advertencia. */
   tone?: "default" | "note" | "warn";
 };
@@ -86,6 +88,12 @@ export type Budget = {
   plansDescription?: string;
   comparison?: BudgetComparison;
   timeline?: BudgetTimeline;
+  /** Se muestran ANTES de los planes y precios (alcance, requisitos, exclusiones). */
   sections: BudgetSection[];
+  /** Título opcional que encabeza el bloque de `sections`. */
+  sectionsTitle?: string;
+  /** Se muestran DESPUÉS de los planes y precios (condiciones, garantía). */
+  closingSections?: BudgetSection[];
+  closingSectionsTitle?: string;
   cta?: BudgetCta;
 };

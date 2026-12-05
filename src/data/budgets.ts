@@ -61,15 +61,111 @@ export const budgets: Record<string, Budget> = {
     date: "04/12/2026",
     validity: "10 días corridos",
     intro:
-      "Una tienda propia en WordPress + WooCommerce, desarrollada a medida, conectada a Dux para que el stock y los precios vivan en un solo lugar, y con un panel pensado para administrar el negocio desde el celular. Sin comisión por venta: lo que entra por la tienda es tuyo, descontando únicamente la comisión que cobre la pasarela de pago.",
+      "Una tienda online propia, desarrollada a medida y conectada a tu sistema de gestión, para que el stock y los precios vivan en un solo lugar, con un panel pensado para administrar el negocio desde el celular. Sin comisión por venta: lo que entra por la tienda es tuyo, descontando únicamente la comisión que cobre la pasarela de pago.",
     summary: {
-      projectType: "E-commerce a medida en WordPress + WooCommerce con conexión a ERP Dux",
-      totalValue: "Desde $850.000 hasta $1.490.000 ARS",
-      estimatedTimeline: "2 semanas a 8 semanas, según la opción",
-      paymentSchedule: "40% para reservar agenda / 30% en aprobación / 30% al publicar",
+      projectType: "Tienda online a medida con conexión al sistema de gestión y panel de autogestión",
+      estimatedTimeline: "De 2 a 8 semanas, según el alcance elegido",
     },
 
-    plansTitle: "Opciones de contratación",
+    sectionsTitle: "Alcance del proyecto",
+    sections: [
+      {
+        title: "1. El objetivo",
+        description:
+          "Bárbara Moda Femenina está en un camino de expansión: el negocio viene creciendo y suma un segundo local. Ese crecimiento multiplica el trabajo manual —controlar el stock entre locales, responder consultas por privado, tomar pedidos de a uno, coordinar envíos— y es justamente la parte que no escala. El objetivo de este proyecto es sumar un canal de venta digital que funcione solo y descargue esa operación, para que la marca pueda crecer sin que crezca en la misma proporción la gestión diaria.",
+        items: [
+          "Vender y cobrar las 24 horas sin atención manual: la clienta elige, paga y recibe la confirmación sola.",
+          "Un solo stock real: lo que se publica sale de tu sistema de gestión, así no se vende algo que ya no está en ninguno de los dos locales.",
+          "Pedidos, clientes y envíos ordenados en un panel, en lugar de repartidos entre conversaciones de Instagram y WhatsApp.",
+          "Alcance más allá de Villa Dolores: catálogo abierto a todo el país, con envíos integrados y presencia en buscadores y en los asistentes de IA que hoy recomiendan dónde comprar.",
+          "Una base preparada para el segundo local y para los que vengan, sin sumar carga administrativa proporcional.",
+        ],
+      },
+      {
+        title: "2. Qué vas a recibir",
+        description:
+          "Este es el alcance completo del proyecto. Más abajo, en las opciones de contratación, se detalla qué parte llega en cada una.",
+        groups: [
+          {
+            title: "Tu tienda online",
+            items: [
+              "Diseño a medida con la identidad de Bárbara: logo, paleta y estilo de la marca, pensado primero para celular.",
+              "Catálogo navegable por categorías, talles y colores, con buscador y fichas de producto claras.",
+              "Páginas esenciales: Inicio, Tienda, Producto, Carrito, Finalizar compra, Contacto, Cambios y Envíos.",
+              "Productos cargados y organizados a partir de la información que ya tenés.",
+            ],
+          },
+          {
+            title: "Conexión con tu sistema",
+            items: [
+              "Conexión con Dux: stock, precios y productos se actualizan solos, sin cargar nada dos veces.",
+              "Una única fuente de verdad: lo que cambia en tu sistema de gestión se refleja en la tienda.",
+            ],
+          },
+          {
+            title: "Cobros y envíos",
+            items: [
+              "Cobro online con las pasarelas de pago que acordemos, como Mercado Pago.",
+              "Cálculo de envíos a todo el país con el operador que elijas.",
+              "Mails automáticos de confirmación de cada pedido.",
+            ],
+          },
+          {
+            title: "Panel de autogestión",
+            items: [
+              "Un panel simple y optimizado para gestionar pedidos, productos y clientes, desde el celular o la computadora.",
+              "Personalizador propio: cambiás banners, logo, títulos, colores y estilo general del sitio, sin depender de nadie.",
+              "Sección de marketing: cupones y promociones, recuperación de carritos abandonados, captura de contactos y newsletter.",
+            ],
+          },
+          {
+            title: "Visibilidad en buscadores y en IA",
+            items: [
+              "SEO completo: estructura, títulos, descripciones, velocidad y datos de producto para aparecer bien en Google.",
+              "GEO: el catálogo queda preparado para que asistentes como ChatGPT, Gemini o Perplexity puedan leerlo y recomendarlo.",
+              "Analítica configurada con Google Analytics y Meta Pixel, con seguimiento de compras.",
+              "Fichas de producto redactadas con criterio de venta y de búsqueda.",
+            ],
+          },
+          {
+            title: "Acompañamiento",
+            items: [
+              "Manual de uso práctico, con todo lo necesario para aprender a usar la plataforma.",
+              "Videollamadas pactadas para despejar dudas y mostrar cómo funciona.",
+              "Garantía sobre cualquier error de funcionamiento de lo entregado.",
+            ],
+          },
+        ],
+      },
+      {
+        title: "3. Kit de Arranque: lo que necesito de vos",
+        tone: "warn",
+        description:
+          "Los plazos se cuentan a partir de que recibo el Kit completo y el anticipo. Si el material llega más tarde de lo previsto, la fecha de publicación se reacomoda en conjunto para que el proyecto avance sin apuros.",
+        items: [
+          "Logo en vectores (.ai, .svg o .pdf editable) y, si existe, el manual de marca.",
+          "Fotos de producto en buena calidad, idealmente con fondo parejo.",
+          "Listado de productos con nombre, precio, talles, colores y stock cargados y ordenados.",
+          "Textos: quién sos, qué vende el local, políticas de cambio, devolución y envío, y datos de contacto.",
+          "Accesos a tu sistema de gestión, a la cuenta del operador de envíos, al hosting, al dominio y a las redes.",
+          "Una persona de tu lado que responda consultas en menos de 24 horas durante el desarrollo.",
+        ],
+      },
+      {
+        title: "4. Qué no está incluido",
+        items: [
+          "Hosting y dominio .com.ar, que se contratan a tu nombre.",
+          "Licencias de software de terceros, en caso de que alguna función puntual las requiera. Te aviso antes y decidís vos.",
+          "Comisiones de las pasarelas de pago y de los operadores de envío.",
+          "Producción fotográfica y de video de los productos.",
+          "Diseño de identidad de marca desde cero: se trabaja sobre el logo y los colores actuales.",
+          "Gestión de redes sociales, pauta publicitaria y presupuesto de campañas.",
+          "Carga manual de productos que no estén previamente cargados en tu sistema de gestión.",
+        ],
+      },
+    ],
+
+    plansTitle: "Planes y precios",
     plansDescription:
       "Tres formas de encarar el mismo proyecto. Cambian el alcance de la primera entrega, el plazo y la forma de pago.",
     plans: [
@@ -85,15 +181,12 @@ export const budgets: Record<string, Budget> = {
         timeline: "3 semanas hábiles desde el Kit de Arranque",
         payment: "50% para reservar agenda / 50% al publicar",
         features: [
-          "Diseño con la identidad de la marca: logo, paleta y tipografías, sobre una base desarrollada a medida.",
-          "Catálogo navegable con categorías, talles, colores y buscador.",
-          "Hasta 60 productos cargados y sincronizados desde Dux (nombre, precio, stock, imágenes).",
-          "Conector Dux ↔ WooCommerce instalado y configurado: stock y precios actualizados automáticamente.",
-          "Checkout funcionando con Mercado Pago y cálculo de envíos con el operador que definas.",
-          "Panel de pedidos, productos y clientes listo para usar desde el celular.",
-          "Páginas esenciales: Inicio, Tienda, Producto, Carrito, Checkout, Contacto, Cambios y Envíos.",
-          "SEO técnico base: títulos, descripciones, sitemap, velocidad y Google Search Console.",
-          "Capacitación grabada de 90 minutos + manual escrito.",
+          "Tienda publicada y lista para vender, con la identidad de la marca.",
+          "Hasta 60 productos cargados y sincronizados con tu sistema de gestión.",
+          "Cobro online y cálculo de envíos.",
+          "Panel de pedidos, productos y clientes.",
+          "SEO base para empezar a aparecer en buscadores.",
+          "Manual de uso práctico y 1 videollamada pactada.",
           "30 días de garantía sobre errores de lo entregado.",
         ],
         caveats: [
@@ -110,24 +203,20 @@ export const budgets: Record<string, Budget> = {
           "El proyecto entero bajo un solo contrato y un solo precio, con la tienda operativa desde la segunda semana.",
         price: "$1.490.000",
         priceNote: "Pago único · todo incluido",
-        recurring: "Soporte desde $110.000 / mes",
+        recurring: "Soporte desde $75.000 / mes",
         recurringNote: "Opcional, se contrata al finalizar",
         timeline: "Operativa en 2 semanas · completa en 6 a 8 semanas",
         payment: "40% para reservar agenda / 30% en aprobación / 30% al publicar",
         recommended: true,
         recommendedLabel: "Recomendada",
         features: [
-          "Todo el alcance de la Etapa 1, sin límites de catálogo.",
-          "Catálogo completo: carga y control de calidad de todos los productos que tengas en Dux.",
-          "Personalizador propio en el panel: cambiás banners, logo, títulos, colores y textos destacados sin tocar código.",
-          "Sección de marketing: cupones y promociones, recuperación de carritos abandonados, captura de contactos y newsletter.",
-          "Integración completa con las pasarelas de pago y envíos que acordemos.",
-          "SEO avanzado: estructura de categorías, contenido optimizado, datos estructurados de producto y precio, velocidad y Core Web Vitals.",
-          "GEO, optimización para agentes de IA: datos estructurados Schema.org, feed de catálogo y archivo llms.txt para que ChatGPT, Gemini y Perplexity puedan leer y recomendar tus productos.",
-          "Fichas de producto redactadas con criterio de venta y de búsqueda, hasta 150 productos.",
-          "Analítica configurada: Google Analytics 4 y Meta Pixel, con seguimiento de compras.",
-          "Dos rondas de revisión incluidas sobre el diseño aprobado.",
-          "Capacitación en vivo de 2 horas, grabada, + manual escrito.",
+          "Todo el alcance del proyecto, sin límites de catálogo.",
+          "Catálogo completo cargado y controlado.",
+          "Personalizador del sitio y sección de marketing.",
+          "SEO avanzado, GEO para asistentes de IA y analítica configurada.",
+          "Fichas de producto redactadas, hasta 150 productos.",
+          "Dos rondas de revisión sobre el diseño aprobado.",
+          "Manual de uso práctico y 2 videollamadas pactadas.",
           "60 días de garantía sobre errores de lo entregado.",
         ],
       },
@@ -167,7 +256,7 @@ export const budgets: Record<string, Budget> = {
         },
         {
           label: "Plan mensual",
-          values: ["$170.000 (mín. 3 meses)", "Opcional desde $110.000", "$150.000 × 6 meses"],
+          values: ["$170.000 (mín. 3 meses)", "Opcional desde $75.000", "$150.000 × 6 meses"],
         },
         {
           label: "Tienda publicada y vendiendo",
@@ -178,14 +267,18 @@ export const budgets: Record<string, Budget> = {
           values: ["Por etapas", "6 a 8 semanas", "6 a 8 semanas"],
         },
         { label: "Diseño a medida con la identidad de la marca", values: ["✓", "✓", "✓"] },
-        { label: "Sincronización de stock y precios con Dux", values: ["✓", "✓", "✓"] },
+        { label: "Sincronización de stock y precios con tu sistema de gestión", values: ["✓", "✓", "✓"] },
         { label: "Pasarelas de pago y cálculo de envíos", values: ["✓", "✓", "✓"] },
         { label: "Panel de pedidos, productos y clientes", values: ["✓", "✓", "✓"] },
         { label: "Productos cargados", values: ["Hasta 60", "Catálogo completo", "Catálogo completo"] },
         { label: "Personalizador de banners, logos y estilos", values: ["—", "✓", "✓"] },
         { label: "Marketing: cupones, carritos y newsletter", values: ["—", "✓", "✓"] },
-        { label: "SEO avanzado y GEO para agentes de IA", values: ["—", "✓", "✓"] },
+        { label: "SEO avanzado y GEO para asistentes de IA", values: ["—", "✓", "✓"] },
         { label: "Analítica y seguimiento de compras", values: ["—", "✓", "✓"] },
+        {
+          label: "Manual de uso y videollamadas",
+          values: ["Manual + 1 videollamada", "Manual + 2 videollamadas", "Manual + 2 videollamadas"],
+        },
         { label: "Horas mensuales de desarrollo", values: ["5 h", "—", "8 h"] },
         { label: "Reporte mensual de ventas y tráfico", values: ["—", "—", "✓"] },
         { label: "Garantía", values: ["30 días", "60 días", "60 días"] },
@@ -201,14 +294,14 @@ export const budgets: Record<string, Budget> = {
           period: "Hasta el 22/12",
           title: "Kit de Arranque",
           detail:
-            "Me pasás logo en vectores, fotos de producto, listado de productos con precios y stock, textos de marca, políticas de cambio y envío, y los accesos a Dux, hosting y dominio.",
+            "Me pasás logo en vectores, fotos de producto, listado de productos con precios y stock, textos de marca, políticas de cambio y envío, y los accesos a tu sistema de gestión, hosting y dominio.",
           owner: "Bárbara",
         },
         {
           period: "23/12 al 30/12",
           title: "Preparación técnica",
           detail:
-            "Dejo listo el entorno, el hosting, el dominio, el certificado y la conexión con Dux en modo prueba. Esta etapa no requiere tu participación.",
+            "Dejo listo el entorno, el hosting, el dominio, el certificado de seguridad y la conexión con tu sistema de gestión en modo prueba. Esta etapa no requiere tu participación.",
           owner: "Gaspar",
         },
         {
@@ -235,35 +328,10 @@ export const budgets: Record<string, Budget> = {
       ],
     },
 
-    sections: [
+    closingSectionsTitle: "Condiciones y garantía",
+    closingSections: [
       {
-        title: "1. El objetivo",
-        description:
-          "Bárbara Moda Femenina está en un camino de expansión: el negocio viene creciendo y suma un segundo local. Ese crecimiento multiplica el trabajo manual —controlar el stock entre locales, responder consultas por privado, tomar pedidos de a uno, coordinar envíos— y es justamente la parte que no escala. El objetivo de este proyecto es sumar un canal de venta digital que funcione solo y descargue esa operación, para que la marca pueda crecer sin que crezca en la misma proporción la gestión diaria.",
-        items: [
-          "Vender y cobrar las 24 horas sin atención manual: la clienta elige, paga y recibe la confirmación sola.",
-          "Un solo stock real: lo que se publica sale de Dux, así no se vende algo que ya no está en ninguno de los dos locales.",
-          "Pedidos, clientes y envíos ordenados en un panel, en lugar de repartidos entre conversaciones de Instagram y WhatsApp.",
-          "Alcance más allá de Villa Dolores: catálogo abierto a todo el país, con envíos integrados y presencia en buscadores y en los asistentes de IA que hoy recomiendan dónde comprar.",
-          "Una base preparada para el segundo local y para los que vengan, sin sumar carga administrativa proporcional.",
-        ],
-      },
-      {
-        title: "2. Kit de Arranque: lo que necesito de vos",
-        tone: "warn",
-        description:
-          "Los plazos se cuentan a partir de que recibo el Kit completo y el anticipo. Si el material llega más tarde de lo previsto, la fecha de publicación se reacomoda en conjunto para que el proyecto avance sin apuros.",
-        items: [
-          "Logo en vectores (.ai, .svg o .pdf editable) y, si existe, el manual de marca.",
-          "Fotos de producto en buena calidad, idealmente con fondo parejo.",
-          "Listado de productos en Dux con nombre, precio, talles, colores y stock cargados y ordenados.",
-          "Textos: quién sos, qué vende el local, políticas de cambio, devolución y envío, y datos de contacto.",
-          "Accesos: Dux, cuenta del operador de envíos, hosting, dominio y redes.",
-          "Una persona de tu lado que responda consultas en menos de 24 horas durante el desarrollo.",
-        ],
-      },
-      {
-        title: "3. Condiciones comerciales",
+        title: "5. Condiciones comerciales",
         items: [
           "Los valores están expresados en pesos argentinos y tienen una validez de 10 días corridos desde la fecha de este presupuesto.",
           "Pasados los 10 días, o si el proyecto arranca más de 30 días después de la firma, los importes pendientes se actualizan por la variación del dólar oficial del Banco Nación (tipo vendedor) entre la fecha del presupuesto y la fecha de pago.",
@@ -271,12 +339,13 @@ export const budgets: Record<string, Budget> = {
           "Medios de pago: transferencia bancaria o efectivo. Se emite factura.",
           "Cada etapa incluye dos rondas de revisión. Las rondas adicionales o los cambios sobre algo ya aprobado se presupuestan aparte, a $18.000 la hora.",
           "Los pedidos que amplíen el alcance acordado se cotizan por separado y por escrito antes de ejecutarse.",
+          "Costos de terceros a tu cargo, estimados: hosting entre $12.000 y $25.000 por mes y dominio .com.ar alrededor de $8.500 por año.",
           "Si el proyecto se interrumpe por tu decisión, se factura el trabajo efectivamente realizado hasta ese momento y se te entrega todo lo producido.",
           "Si el proyecto queda frenado más de 30 días por falta de material o de respuesta de tu parte, se cierra la etapa en curso, se factura lo hecho y la reanudación se recotiza.",
         ],
       },
       {
-        title: "4. Condiciones específicas de la Opción A",
+        title: "6. Condiciones específicas de la Opción A",
         items: [
           "El Plan Business de $170.000 por mes incluye 5 horas mensuales de desarrollo, actualizaciones, backups y soporte. El mínimo es de 3 meses y después seguís mes a mes, con baja a 30 días de aviso.",
           "Etapa 2, que suma personalizador, marketing y catálogo completo: $560.000.",
@@ -287,19 +356,7 @@ export const budgets: Record<string, Budget> = {
         ],
       },
       {
-        title: "5. Qué no está incluido",
-        items: [
-          "Hosting, estimado entre $12.000 y $25.000 por mes, y dominio .com.ar, alrededor de $8.500 por año, que se contratan a tu nombre.",
-          "Licencias de plugins premium, en caso de que alguna función puntual las requiera. Te aviso antes y decidís vos.",
-          "Comisiones de Mercado Pago, de la pasarela que elijas y de los operadores de envío.",
-          "Producción fotográfica y de video de los productos.",
-          "Diseño de identidad de marca desde cero: se trabaja sobre el logo y los colores actuales.",
-          "Gestión de redes sociales, pauta publicitaria y presupuesto de campañas.",
-          "Carga manual de productos que no estén previamente cargados en Dux.",
-        ],
-      },
-      {
-        title: "6. Garantía, soporte y propiedad",
+        title: "7. Garantía, soporte y propiedad",
         items: [
           "Garantía de 30 días en la Opción A y de 60 días en las Opciones B y C sobre cualquier error de funcionamiento de lo entregado, sin cargo.",
           "La garantía cubre errores, no cambios de alcance ni funciones nuevas.",

@@ -307,6 +307,28 @@ const SectionCard = ({ section }: { section: BudgetSection }) => (
         ))}
       </ul>
     )}
+    {section.groups && (
+      <div className="mt-6 grid grid-cols-1 gap-5 md:grid-cols-2">
+        {section.groups.map((group) => (
+          <div
+            key={group.title}
+            className="rounded-lg border border-[var(--border)] bg-[rgba(148,163,184,0.04)] p-5"
+          >
+            <h4 className="text-[0.72rem] font-semibold uppercase tracking-[0.16em] text-[var(--accent-bright)]">
+              {group.title}
+            </h4>
+            <ul className="mt-3 space-y-2.5 text-sm">
+              {group.items.map((item) => (
+                <li key={item} className="flex items-start gap-2.5 text-[var(--text-2)]">
+                  <Check />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    )}
   </article>
 );
 
@@ -373,11 +395,28 @@ export default function BudgetPage({ data }: BudgetPageProps) {
             <h2 className="mb-5 text-lg font-semibold">Resumen del Proyecto</h2>
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
               <InfoItem label="Tipo de proyecto" value={data.summary.projectType} />
-              <InfoItem label="Valor total" value={data.summary.totalValue} />
+              {data.summary.totalValue && (
+                <InfoItem label="Valor total" value={data.summary.totalValue} />
+              )}
               <InfoItem label="Plazo estimado" value={data.summary.estimatedTimeline} />
-              <InfoItem label="Pago" value={data.summary.paymentSchedule} />
+              {data.summary.paymentSchedule && (
+                <InfoItem label="Pago" value={data.summary.paymentSchedule} />
+              )}
             </div>
           </section>
+
+          {data.sections.length > 0 && (
+            <section className="flex flex-col gap-6">
+              {data.sectionsTitle && (
+                <SectionHeading eyebrow="Alcance" title={data.sectionsTitle} />
+              )}
+              <div className="flex flex-col gap-6">
+                {data.sections.map((section) => (
+                  <SectionCard key={section.title} section={section} />
+                ))}
+              </div>
+            </section>
+          )}
 
           {data.plans && data.plans.length > 0 && (
             <section className="flex flex-col gap-6">
@@ -398,16 +437,18 @@ export default function BudgetPage({ data }: BudgetPageProps) {
 
           {data.timeline && <TimelineBlock timeline={data.timeline} />}
 
-          <section className="flex flex-col gap-6">
-            {data.plans && data.plans.length > 0 && (
-              <SectionHeading eyebrow="Detalle" title="Alcance y condiciones" />
-            )}
-            <div className="flex flex-col gap-6">
-              {data.sections.map((section) => (
-                <SectionCard key={section.title} section={section} />
-              ))}
-            </div>
-          </section>
+          {data.closingSections && data.closingSections.length > 0 && (
+            <section className="flex flex-col gap-6">
+              {data.closingSectionsTitle && (
+                <SectionHeading eyebrow="Condiciones" title={data.closingSectionsTitle} />
+              )}
+              <div className="flex flex-col gap-6">
+                {data.closingSections.map((section) => (
+                  <SectionCard key={section.title} section={section} />
+                ))}
+              </div>
+            </section>
+          )}
 
           {data.cta && <CtaBlock cta={data.cta} />}
 
