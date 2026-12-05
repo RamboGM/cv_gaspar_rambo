@@ -174,10 +174,10 @@ export const budgets: Record<string, Budget> = {
         name: "Etapa 1 — Lanzamiento",
         pitch:
           "La tienda publicada y vendiendo con lo esencial, para después ampliarla por etapas.",
-        price: "$850.000",
+        price: "$750.000",
         priceNote: "Pago único por la Etapa 1",
-        recurring: "+ $170.000 / mes",
-        recurringNote: "Plan Business, mínimo 3 meses",
+        recurring: "Opcional: $75.000 / mes",
+        recurringNote: "Plan Business de soporte, sin permanencia mínima",
         timeline: "3 semanas hábiles desde el Kit de Arranque",
         payment: "50% para reservar agenda / 50% al publicar",
         features: [
@@ -193,7 +193,7 @@ export const budgets: Record<string, Budget> = {
           "El personalizador de banners, logos y estilos entra en la Etapa 2.",
           "La sección de marketing y la optimización GEO entran en las etapas siguientes.",
           "La carga de productos de esta etapa es de hasta 60.",
-          "El Plan Business forma parte de esta opción, con un mínimo de 3 meses.",
+          "El Plan Business es un soporte mensual opcional. Las Etapas 2 y 3 se contratan y se abonan por separado.",
         ],
       },
       {
@@ -251,12 +251,12 @@ export const budgets: Record<string, Budget> = {
       rows: [
         {
           label: "Desarrollo",
-          values: ["$850.000", "$1.490.000", "$1.390.000"],
+          values: ["$750.000", "$1.490.000", "$1.390.000"],
           emphasis: true,
         },
         {
           label: "Plan mensual",
-          values: ["$170.000 (mín. 3 meses)", "Opcional desde $75.000", "$150.000 × 6 meses"],
+          values: ["Opcional $75.000", "Opcional desde $75.000", "$150.000 × 6 meses"],
         },
         {
           label: "Tienda publicada y vendiendo",
@@ -279,7 +279,7 @@ export const budgets: Record<string, Budget> = {
           label: "Manual de uso y videollamadas",
           values: ["Manual + 1 videollamada", "Manual + 2 videollamadas", "Manual + 2 videollamadas"],
         },
-        { label: "Horas mensuales de desarrollo", values: ["5 h", "—", "8 h"] },
+        { label: "Horas mensuales de desarrollo", values: ["5 h con Plan Business", "—", "8 h"] },
         { label: "Reporte mensual de ventas y tráfico", values: ["—", "—", "✓"] },
         { label: "Garantía", values: ["30 días", "60 días", "60 días"] },
       ],
@@ -347,15 +347,14 @@ export const budgets: Record<string, Budget> = {
       {
         title: "6. Cómo sigue la Opción A",
         description:
-          "La Opción A se contrata por etapas. Son tres conceptos distintos, que se pagan por separado:",
+          "La Opción A se contrata por etapas. Cada etapa se paga por separado, y el soporte mensual es opcional:",
         items: [
-          "Etapa 1 — Lanzamiento: la tienda publicada y vendiendo, $850.000 en un único pago.",
-          "Plan Business: $170.000 por mes, con un mínimo de 3 meses y después mes a mes, con baja avisando con 30 días. Incluye 5 horas mensuales de ajustes y mejoras, actualizaciones, backups y soporte. Las horas son para el mantenimiento y los pedidos del día a día; no se usan para construir las etapas siguientes.",
+          "Etapa 1 — Lanzamiento: la tienda publicada y vendiendo, $750.000 en un único pago.",
           "Etapa 2 — Personalizador, marketing y catálogo completo: $390.000 en un único pago, cuando decidas avanzar.",
           "Etapa 3 — SEO avanzado, GEO y analítica: $315.000 en un único pago, cuando decidas avanzar.",
+          "Plan Business (opcional): $75.000 por mes, sin permanencia mínima y con baja avisando con 30 días. Es un soporte mensual que incluye 5 horas de ajustes y mejoras, actualizaciones y backups. Las horas son para el mantenimiento y los pedidos del día a día; no se usan para construir las etapas siguientes.",
           "Los precios de las Etapas 2 y 3 quedan congelados en pesos durante 90 días desde la publicación de la Etapa 1.",
-          "El 50% de lo abonado en Plan Business durante los primeros 3 meses se acredita a la Etapa 2 si se contrata dentro de ese plazo.",
-          "Ejemplo: Etapa 1, 6 meses de Plan Business y las Etapas 2 y 3 suman $2.575.000; con el crédito del 50% sobre los primeros 3 meses del plan, el total es de $2.320.000.",
+          "Ejemplo: la Etapa 1 y las Etapas 2 y 3 suman $1.455.000. Si además sumás el Plan Business durante 6 meses, el total es de $1.905.000.",
           "Si en cualquier momento preferís pasar a la Opción B, se descuenta la totalidad de lo abonado en la Etapa 1.",
         ],
       },
