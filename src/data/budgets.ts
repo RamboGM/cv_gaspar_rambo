@@ -345,13 +345,17 @@ export const budgets: Record<string, Budget> = {
         ],
       },
       {
-        title: "6. Condiciones específicas de la Opción A",
+        title: "6. Cómo sigue la Opción A",
+        description:
+          "La Opción A se contrata por etapas. Son tres conceptos distintos, que se pagan por separado:",
         items: [
-          "El Plan Business de $170.000 por mes incluye 5 horas mensuales de desarrollo, actualizaciones, backups y soporte. El mínimo es de 3 meses y después seguís mes a mes, con baja a 30 días de aviso.",
-          "Etapa 2, que suma personalizador, marketing y catálogo completo: $560.000.",
-          "Etapa 3, que suma SEO avanzado, GEO y analítica: $450.000.",
+          "Etapa 1 — Lanzamiento: la tienda publicada y vendiendo, $850.000 en un único pago.",
+          "Plan Business: $170.000 por mes, con un mínimo de 3 meses y después mes a mes, con baja avisando con 30 días. Incluye 5 horas mensuales de ajustes y mejoras, actualizaciones, backups y soporte. Las horas son para el mantenimiento y los pedidos del día a día; no se usan para construir las etapas siguientes.",
+          "Etapa 2 — Personalizador, marketing y catálogo completo: $390.000 en un único pago, cuando decidas avanzar.",
+          "Etapa 3 — SEO avanzado, GEO y analítica: $315.000 en un único pago, cuando decidas avanzar.",
           "Los precios de las Etapas 2 y 3 quedan congelados en pesos durante 90 días desde la publicación de la Etapa 1.",
           "El 50% de lo abonado en Plan Business durante los primeros 3 meses se acredita a la Etapa 2 si se contrata dentro de ese plazo.",
+          "Ejemplo: Etapa 1, 6 meses de Plan Business y las Etapas 2 y 3 suman $2.575.000; con el crédito del 50% sobre los primeros 3 meses del plan, el total es de $2.320.000.",
           "Si en cualquier momento preferís pasar a la Opción B, se descuenta la totalidad de lo abonado en la Etapa 1.",
         ],
       },
