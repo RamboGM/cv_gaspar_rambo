@@ -201,7 +201,7 @@ export const budgets: Record<string, Budget> = {
         name: "Pack Completo",
         pitch:
           "El proyecto entero bajo un solo contrato y un solo precio, con la tienda operativa desde la segunda semana.",
-        price: "$1.490.000",
+        price: "$1.250.000",
         priceNote: "Pago único · todo incluido",
         recurring: "Soporte desde $75.000 / mes",
         recurringNote: "Opcional, se contrata al finalizar",
@@ -225,7 +225,7 @@ export const budgets: Record<string, Budget> = {
         name: "Pack Completo + Plan Crecimiento",
         pitch:
           "El Pack Completo con descuento, más seis meses de trabajo mensual sobre la tienda ya publicada.",
-        price: "$1.390.000",
+        price: "$1.150.000",
         priceNote: "Pago único · $100.000 de descuento",
         recurring: "+ $150.000 / mes × 6",
         recurringNote: "Comprometidos por contrato desde la publicación",
@@ -251,7 +251,7 @@ export const budgets: Record<string, Budget> = {
       rows: [
         {
           label: "Desarrollo",
-          values: ["$750.000", "$1.490.000", "$1.390.000"],
+          values: ["$750.000", "$1.250.000", "$1.150.000"],
           emphasis: true,
         },
         {
